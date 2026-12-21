@@ -1,15 +1,9 @@
 .env
 secrets.conf
-*.bkp
 *.swp
-*.csv
 *.tmp
-*.zip
 printer-[0-9]*_[0-9]*.cfg
-ShakeTune_results
 *.bak
-*.secrets
-crowsnest.conf.[0-9]*-[0-9]*-[0-9]*-[0-9]*
 *.bkp
 *.csv
 *.zip
